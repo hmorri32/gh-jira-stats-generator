@@ -27,10 +27,6 @@ export interface GitHubMetrics {
     mentionedInPRs: number;
     mentionedInIssues: number;
   };
-  temporalData: {
-    contributionsByQuarter: Map<string, number>;
-    contributionsByMonth: Map<string, number>;
-  };
 }
 
 export interface JiraMetrics {
